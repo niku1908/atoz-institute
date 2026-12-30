@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Other Appliances Repair">
+  <defs>
+    <linearGradient id="metal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#e2e8f0"/>
+      <stop offset="55%" stop-color="#94a3b8"/>
+      <stop offset="100%" stop-color="#64748b"/>
+    </linearGradient>
+    <linearGradient id="handlePink" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ff4d94"/>
+      <stop offset="100%" stop-color="#c2185b"/>
+    </linearGradient>
+    <mask id="wrenchMask">
+      <rect width="64" height="64" fill="white"/>
+      <g transform="rotate(-45 32 32)">
+        <path d="M28.2 4h7.6v10.5a3.8 3.8 0 0 1-7.6 0z" fill="black"/>
+        <circle cx="32" cy="48.5" r="2.6" fill="black"/>
+      </g>
+    </mask>
+  </defs>
+  <!-- Screwdriver shaft & tip (bottom-left to top-right) -->
+  <path d="M21 43l25-25" stroke="#64748b" stroke-width="4.5" stroke-linecap="round"/>
+  <path d="M44 20l6.5-6.5 3 3-6.5 6.5z" fill="#94a3b8" stroke="#475569" stroke-width="0.9" stroke-linejoin="round"/>
+  <!-- Screwdriver handle (bottom-left) -->
+  <g transform="rotate(-45 19 45)">
+    <rect x="6" y="40" width="21" height="10" rx="5" fill="url(#handlePink)" stroke="#9d174d" stroke-width="1"/>
+    <line x1="12" y1="42.5" x2="21" y2="42.5" stroke="#ffc2da" stroke-width="1.6" stroke-linecap="round" opacity="0.7"/>
+  </g>
+  <!-- Wrench (top-left to bottom-right, crossing the screwdriver) -->
+  <g mask="url(#wrenchMask)">
+    <g transform="rotate(-45 32 32)">
+      <rect x="27" y="14" width="10" height="39" rx="4.5" fill="url(#metal)" stroke="#475569" stroke-width="1.2"/>
+      <circle cx="32" cy="14" r="9.5" fill="url(#metal)" stroke="#475569" stroke-width="1.2"/>
+    </g>
+  </g>
+  <!-- Wrench inner stroke details -->
+  <g transform="rotate(-45 32 32)">
+    <path d="M28.2 5.2v9.3a3.8 3.8 0 0 0 7.6 0V5.2" fill="none" stroke="#475569" stroke-width="1.1"/>
+    <circle cx="32" cy="48.5" r="2.6" fill="none" stroke="#475569" stroke-width="1"/>
+  </g>
+  <!-- Little accent sparkles -->
+  <circle cx="52" cy="28" r="2.2" fill="#ffc531"/>
+  <circle cx="32" cy="12" r="1.8" fill="#38bdf8"/>
+</svg>

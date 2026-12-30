@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Microwave Oven">
+  <defs>
+    <linearGradient id="mwBody" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f1f5f9"/>
+      <stop offset="100%" stop-color="#cbd5e1"/>
+    </linearGradient>
+    <linearGradient id="mwGlow" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fde68a"/>
+      <stop offset="55%" stop-color="#fbbf24"/>
+      <stop offset="100%" stop-color="#f97316"/>
+    </linearGradient>
+  </defs>
+  <!-- Feet -->
+  <rect x="11" y="48" width="7" height="4" rx="2" fill="#334155"/>
+  <rect x="46" y="48" width="7" height="4" rx="2" fill="#334155"/>
+  <!-- Outer body -->
+  <rect x="5" y="13" width="54" height="36" rx="6" fill="url(#mwBody)" stroke="#64748b" stroke-width="1.5"/>
+  <!-- Top gloss -->
+  <path d="M12 16h40" stroke="#ffffff" stroke-width="2" stroke-linecap="round" opacity="0.9"/>
+  <!-- Door frame -->
+  <rect x="10" y="19" width="32" height="24" rx="4" fill="#1e293b"/>
+  <!-- Warm glowing window -->
+  <rect x="13" y="22" width="26" height="18" rx="2.5" fill="url(#mwGlow)"/>
+  <!-- Heat waves inside -->
+  <path d="M21 35c-1.5-2 1.5-4 0-6" fill="none" stroke="#fff7ed" stroke-width="2" stroke-linecap="round" opacity="0.9"/>
+  <path d="M26 35c-1.5-2 1.5-4 0-6" fill="none" stroke="#fff7ed" stroke-width="2" stroke-linecap="round" opacity="0.9"/>
+  <path d="M31 35c-1.5-2 1.5-4 0-6" fill="none" stroke="#fff7ed" stroke-width="2" stroke-linecap="round" opacity="0.9"/>
+  <!-- Turntable tray -->
+  <ellipse cx="26" cy="38" rx="9" ry="1.8" fill="#7c2d12" opacity="0.35"/>
+  <!-- Right control panel -->
+  <rect x="45" y="19" width="10" height="24" rx="2.5" fill="#334155"/>
+  <!-- Digital display -->
+  <rect x="46.5" y="21.5" width="7" height="4.5" rx="1" fill="#38bdf8"/>
+  <!-- Dial -->
+  <circle cx="50" cy="32" r="3" fill="#f8fafc"/>
+  <line x1="50" y1="32" x2="51.8" y2="30.4" stroke="#334155" stroke-width="1.2" stroke-linecap="round"/>
+  <!-- Start button -->
+  <rect x="47" y="38" width="6" height="2.8" rx="1.4" fill="#d81b72"/>
+</svg>

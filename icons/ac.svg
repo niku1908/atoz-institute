@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Air Conditioner">
+  <defs>
+    <linearGradient id="acBody" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f4f8ff"/>
+      <stop offset="65%" stop-color="#dce7fa"/>
+      <stop offset="100%" stop-color="#c3d4f0"/>
+    </linearGradient>
+    <linearGradient id="acWind" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#2563eb"/>
+    </linearGradient>
+  </defs>
+  <!-- AC unit body -->
+  <rect x="4" y="10" width="56" height="24" rx="7" fill="url(#acBody)" stroke="#8fa8d4" stroke-width="1.5"/>
+  <!-- Top gloss highlight -->
+  <path d="M12 13.5h40" stroke="#ffffff" stroke-width="2.5" stroke-linecap="round" opacity="0.9"/>
+  <!-- Vent opening -->
+  <rect x="10" y="25" width="44" height="6" rx="2.5" fill="#1e3a5f"/>
+  <!-- Louver bar -->
+  <rect x="11.5" y="27.5" width="41" height="2" rx="1" fill="#64748b"/>
+  <!-- Status LED & button -->
+  <circle cx="51" cy="18.5" r="2.2" fill="#22c55e"/>
+  <circle cx="44" cy="18.5" r="1.6" fill="#38bdf8"/>
+  <!-- Cool air waves -->
+  <path d="M18 36c-2 4 3 6 1 11" fill="none" stroke="url(#acWind)" stroke-width="3.2" stroke-linecap="round"/>
+  <path d="M32 36c-2 5 3 7 1 13" fill="none" stroke="url(#acWind)" stroke-width="3.2" stroke-linecap="round"/>
+  <path d="M46 36c-2 4 3 6 1 11" fill="none" stroke="url(#acWind)" stroke-width="3.2" stroke-linecap="round"/>
+  <!-- Small frost dots -->
+  <circle cx="25" cy="52" r="2" fill="#7dd3fc"/>
+  <circle cx="40" cy="52" r="1.8" fill="#7dd3fc"/>
+</svg>

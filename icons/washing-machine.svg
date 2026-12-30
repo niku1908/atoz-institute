@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Washing Machine">
+  <defs>
+    <linearGradient id="wmBody" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f8fbff"/>
+      <stop offset="100%" stop-color="#d2dff2"/>
+    </linearGradient>
+    <linearGradient id="wmWater" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#1d4ed8"/>
+    </linearGradient>
+    <linearGradient id="wmRing" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#475569"/>
+      <stop offset="100%" stop-color="#1e293b"/>
+    </linearGradient>
+    <clipPath id="drumClip">
+      <circle cx="32" cy="38" r="12.5"/>
+    </clipPath>
+  </defs>
+  <!-- Body -->
+  <rect x="11" y="6" width="42" height="52" rx="7" fill="url(#wmBody)" stroke="#8fa8d4" stroke-width="1.5"/>
+  <!-- Top control panel divider -->
+  <line x1="12" y1="18" x2="52" y2="18" stroke="#9db2d6" stroke-width="1.5"/>
+  <!-- Detergent drawer -->
+  <rect x="16" y="10" width="12" height="5" rx="2" fill="#e2e8f0" stroke="#94a3b8" stroke-width="1"/>
+  <!-- Dial -->
+  <circle cx="35" cy="12.5" r="3.4" fill="#2444d8"/>
+  <line x1="35" y1="12.5" x2="36.8" y2="10.6" stroke="#ffffff" stroke-width="1.4" stroke-linecap="round"/>
+  <!-- Buttons -->
+  <circle cx="43.5" cy="12.5" r="1.8" fill="#d81b72"/>
+  <circle cx="48" cy="12.5" r="1.8" fill="#ffc531"/>
+  <!-- Door outer ring -->
+  <circle cx="32" cy="38" r="15.8" fill="url(#wmRing)"/>
+  <!-- Door inner glass bg -->
+  <circle cx="32" cy="38" r="12.5" fill="#bae6fd"/>
+  <!-- Swirling water inside drum -->
+  <g clip-path="url(#drumClip)">
+    <path d="M18 37c4-4 9 3 14 0s10-4 15 1v16H18z" fill="url(#wmWater)"/>
+    <path d="M18 41c5-3 9 2 14-1s9-3 15 1v13H18z" fill="#60a5fa" opacity="0.55"/>
+    <!-- Bubbles -->
+    <circle cx="27" cy="34" r="2.2" fill="#ffffff" opacity="0.9"/>
+    <circle cx="34" cy="31" r="1.6" fill="#ffffff" opacity="0.85"/>
+    <circle cx="39" cy="36" r="2" fill="#ffffff" opacity="0.85"/>
+    <circle cx="31" cy="42" r="1.5" fill="#e0f2fe" opacity="0.9"/>
+  </g>
+  <!-- Glass gloss arc -->
+  <path d="M23 33a10 10 0 0 1 7-6.5" fill="none" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round" opacity="0.75"/>
+  <!-- Door latch -->
+  <rect x="44.2" y="35" width="2.8" height="6" rx="1.4" fill="#cbd5e1"/>
+</svg>
