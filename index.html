@@ -1,11 +1,219 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Home | A to Z Home Appliances Technical Training Institute</title>
-<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@700;800&family=Nunito+Sans:wght@400;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="style.css">
-<script>try{if(localStorage.theme==="dark")document.documentElement.className="dark"}catch(e){}</script></head><body>
-<header><a class="logo" href="index.html"><b>A–Z</b> Appliance Institute</a><nav><a href="index.html#training">Training</a><a href="index.html#repair">Repair</a><a href="contact.html">Contact</a><button id="theme" type="button">Dark mode</button></nav></header>
-<main><section class="hero"><div><h1>Learn to repair home appliances. Earn with your own hands.</h1>
-<p>Practical technical training and doorstep-ready repair services in Najafgarh, Delhi, led by Master Trainer Bharat Bhushan Agrawal.</p>
-<a class="btn" href="contact.html">Ask about training</a> <a class="btn alt" href="contact.html">Book a repair</a></div>
-<img src="training.jpg" alt="Training of Trainers session for airport staff"></section>
-<section class="band"><h2>No job right now? Learn a skill.</h2><p>If you are a student, between jobs or sitting idle at home, come and learn appliance repair. It can help you find work as a technician or start your own repair business.</p></section>
-<section id="training"><h2>Training courses</h2><div class="grid"><article><img class="icon" src="icons/ac.svg" alt="Air conditioner icon"><h3>AC repair</h3><p>Installation, servicing, gas charging and fault finding.</p></article><article><img class="icon" src="icons/fridge.svg" alt="Refrigerator icon"><h3>Refrigerator repair</h3><p>Cooling system, compressor and electrical faults.</p></article><article><img class="icon" src="icons/washing-machine.svg" alt="Washing machine icon"><h3>Washing machine repair</h3><p>Motors, drainage, drum and control board basics.</p></article><article><img class="icon" src="icons/microwave.svg" alt="Microwave oven icon"><h3>Microwave repair</h3><p>Safe testing and replacement of common parts.</p></article><article><img class="icon" src="icons/pcb.svg" alt="PCB circuit board icon"><h3>PCB designing &amp; troubleshooting</h3><p>Circuit design, soldering, component testing and fault repair.</p></article><article><img class="icon" src="icons/tot.svg" alt="Training graduation cap icon"><h3>Training of Trainers (ToT)</h3><p>For trainers and company staff who will teach others.</p></article></div></section>
-<section id="repair"><h2>Repair services</h2><div class="grid"><article><img class="icon" src="icons/ac.svg" alt="Air conditioner icon"><h3>AC</h3><p>Service, gas refill, installation and repair.</p></article><article><img class="icon" src="icons/fridge.svg" alt="Refrigerator icon"><h3>Fridge and freezer</h3><p>Cooling problems, leaks and compressor issues.</p></article><article><img class="icon" src="icons/washing-machine.svg" alt="Washing machine icon"><h3>Washing machine</h3><p>Not spinning, not draining, noise and leakage.</p></article><article><img class="icon" src="icons/microwave.svg" alt="Microwave oven icon"><h3>Microwave</h3><p>Not heating, panel and turntable faults.</p></article><article><img class="icon" src="icons/other-appliances.svg" alt="Repair tools icon"><h3>Other appliances</h3><p>Tell us the problem with any home appliance.</p></article></div></section></main><footer><p>A to Z Home Appliances Technical Training Institute<br>RZ-80, Sai Baba Enclave, Near Tehsil, Najafgarh, Delhi 110043<br><a href="mailto:bharat.agl@gmail.com">bharat.agl@gmail.com</a></p></footer><script src="script.js"></script></body></html>
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Practical AC, refrigerator, washing machine, microwave, PCB designing &amp; troubleshooting training and appliance repair services in Najafgarh, Delhi.">
+  <meta property="og:title" content="A to Z Home Appliances Technical Training Institute">
+  <meta property="og:description" content="Learn practical appliance repair &amp; PCB troubleshooting or book trusted repair services in Najafgarh, Delhi.">
+  <meta property="og:type" content="website">
+  <link rel="icon" type="image/svg+xml" href="icons/tot.svg">
+  <title>Home | A to Z Home Appliances Technical Training Institute</title>
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@700;800&family=Nunito+Sans:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script>try{if(localStorage.theme==="dark")document.documentElement.className="dark"}catch(e){}</script>
+</head>
+<body>
+  <header>
+    <a class="logo" href="index.html"><b>A–Z</b> Appliance Institute</a>
+    <nav>
+      <a href="#training">Training</a>
+      <a href="#repair">Repair</a>
+      <a href="#faq">FAQ</a>
+      <a href="contact.html">Contact</a>
+      <button id="theme" type="button">Dark mode</button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div>
+        <span class="pill"><i></i> Najafgarh, Delhi · Open for enquiries</span>
+        <h1>Learn to repair home appliances. Earn with your own hands.</h1>
+        <p class="hero-lead">Practical technical training and doorstep-ready repair services in Najafgarh, Delhi, led by Master Trainer Bharat Bhushan Agrawal.</p>
+        <div class="actions">
+          <a class="btn" href="contact.html?service=Training">Ask about training</a>
+          <a class="btn alt" href="contact.html?service=AC%20repair">Book a repair</a>
+        </div>
+      </div>
+      <div class="hero-media">
+        <img src="training.jpg" alt="Training of Trainers session for airport staff">
+        <span class="media-badge">Training of Trainers · Airport Staff</span>
+      </div>
+    </section>
+
+    <section class="highlights reveal">
+      <div class="hi-card">
+        <strong>Practical Hands-On Focus</strong>
+        <span>Learn real fault finding, testing and part replacement — not just theory.</span>
+      </div>
+      <div class="hi-card">
+        <strong>Master Trainer Guidance</strong>
+        <span>Sessions led by Bharat Bhushan Agrawal, including ToT for company staff.</span>
+      </div>
+      <div class="hi-card">
+        <strong>Training + Repair Support</strong>
+        <span>Career-ready courses for learners and quick repair help for households.</span>
+      </div>
+    </section>
+
+    <section class="band reveal">
+      <div>
+        <h2>No job right now? Learn a skill.</h2>
+        <p>If you are a student, between jobs or sitting idle at home, come and learn appliance repair. It can help you find work as a technician or start your own repair business.</p>
+      </div>
+      <a class="btn" href="contact.html?service=Training">Join a batch →</a>
+    </section>
+
+    <div class="tabs-wrap" role="group" aria-label="Filter courses and repair services" style="max-width:1200px;margin:auto;padding-left:5%;padding-right:5%;">
+      <button class="tab active" type="button" data-filter="all" aria-pressed="true">Show all</button>
+      <button class="tab" type="button" data-filter="training" aria-pressed="false">Training courses (6)</button>
+      <button class="tab" type="button" data-filter="repair" aria-pressed="false">Repair services (5)</button>
+    </div>
+
+    <section id="training" class="reveal">
+      <div class="sec-head">
+        <h2>Training courses</h2>
+      </div>
+      <div class="grid">
+        <article data-detail="ac-train" role="button" tabindex="0" aria-label="View details for AC repair training">
+          <img class="icon" src="icons/ac.svg" alt="Air conditioner icon">
+          <h3>AC repair</h3>
+          <p>Installation, servicing, gas charging and fault finding.</p>
+          <span class="card-link">View details →</span>
+        </article>
+        <article data-detail="fridge-train" role="button" tabindex="0" aria-label="View details for Refrigerator repair training">
+          <img class="icon" src="icons/fridge.svg" alt="Refrigerator icon">
+          <h3>Refrigerator repair</h3>
+          <p>Cooling system, compressor and electrical faults.</p>
+          <span class="card-link">View details →</span>
+        </article>
+        <article data-detail="wm-train" role="button" tabindex="0" aria-label="View details for Washing machine repair training">
+          <img class="icon" src="icons/washing-machine.svg" alt="Washing machine icon">
+          <h3>Washing machine repair</h3>
+          <p>Motors, drainage, drum and control board basics.</p>
+          <span class="card-link">View details →</span>
+        </article>
+        <article data-detail="mw-train" role="button" tabindex="0" aria-label="View details for Microwave repair training">
+          <img class="icon" src="icons/microwave.svg" alt="Microwave oven icon">
+          <h3>Microwave repair</h3>
+          <p>Safe testing and replacement of common parts.</p>
+          <span class="card-link">View details →</span>
+        </article>
+        <article data-detail="pcb-train" role="button" tabindex="0" aria-label="View details for PCB designing and troubleshooting training">
+          <img class="icon" src="icons/pcb.svg" alt="PCB circuit board icon">
+          <h3>PCB designing &amp; troubleshooting</h3>
+          <p>Circuit design, soldering, component testing and fault repair.</p>
+          <span class="card-link">View details →</span>
+        </article>
+        <article data-detail="tot-train" role="button" tabindex="0" aria-label="View details for Training of Trainers">
+          <img class="icon" src="icons/tot.svg" alt="Training graduation cap icon">
+          <h3>Training of Trainers (ToT)</h3>
+          <p>For trainers and company staff who will teach others.</p>
+          <span class="card-link">View details →</span>
+        </article>
+      </div>
+    </section>
+
+    <section id="repair" class="reveal">
+      <div class="sec-head">
+        <h2>Repair services</h2>
+      </div>
+      <div class="grid">
+        <article data-detail="ac-repair" role="button" tabindex="0" aria-label="View details for AC repair service">
+          <img class="icon" src="icons/ac.svg" alt="Air conditioner icon">
+          <h3>AC</h3>
+          <p>Service, gas refill, installation and repair.</p>
+          <span class="card-link">Book / details →</span>
+        </article>
+        <article data-detail="fridge-repair" role="button" tabindex="0" aria-label="View details for Fridge and freezer repair service">
+          <img class="icon" src="icons/fridge.svg" alt="Refrigerator icon">
+          <h3>Fridge and freezer</h3>
+          <p>Cooling problems, leaks and compressor issues.</p>
+          <span class="card-link">Book / details →</span>
+        </article>
+        <article data-detail="wm-repair" role="button" tabindex="0" aria-label="View details for Washing machine repair service">
+          <img class="icon" src="icons/washing-machine.svg" alt="Washing machine icon">
+          <h3>Washing machine</h3>
+          <p>Not spinning, not draining, noise and leakage.</p>
+          <span class="card-link">Book / details →</span>
+        </article>
+        <article data-detail="mw-repair" role="button" tabindex="0" aria-label="View details for Microwave repair service">
+          <img class="icon" src="icons/microwave.svg" alt="Microwave oven icon">
+          <h3>Microwave</h3>
+          <p>Not heating, panel and turntable faults.</p>
+          <span class="card-link">Book / details →</span>
+        </article>
+        <article data-detail="other-repair" role="button" tabindex="0" aria-label="View details for Other appliances repair service">
+          <img class="icon" src="icons/other-appliances.svg" alt="Repair tools icon">
+          <h3>Other appliances</h3>
+          <p>Tell us the problem with any home appliance.</p>
+          <span class="card-link">Book / details →</span>
+        </article>
+      </div>
+    </section>
+
+    <section id="faq" class="reveal">
+      <div class="sec-head">
+        <h2>Common questions</h2>
+      </div>
+      <div class="faq-list">
+        <details class="faq" open>
+          <summary>Who can join the training courses?</summary>
+          <p>Students, job seekers, beginners or anyone wanting to build a practical skill in home appliance repair or PCB troubleshooting can join.</p>
+        </details>
+        <details class="faq">
+          <summary>How do I know about batch timings and fees?</summary>
+          <p>Call or message us on WhatsApp at +91 98109 25832, or send an enquiry from the Contact page to get the latest batch schedule and fee details.</p>
+        </details>
+        <details class="faq">
+          <summary>Do you provide Training of Trainers (ToT) for company staff?</summary>
+          <p>Yes, special ToT sessions are conducted for trainers and company technical staff by Master Trainer Bharat Bhushan Agrawal.</p>
+        </details>
+        <details class="faq">
+          <summary>Where is the institute located?</summary>
+          <p>RZ-80, Sai Baba Enclave, Near Tehsil, Najafgarh, Delhi 110043. You can open Google Maps directly from our Contact page.</p>
+        </details>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p><strong>A to Z Home Appliances Technical Training Institute</strong></p>
+    <p>RZ-80, Sai Baba Enclave, Near Tehsil, Najafgarh, Delhi 110043</p>
+    <div class="foot-links">
+      <a href="tel:+919810925832">+91 98109 25832</a>
+      <a href="mailto:bharat.agl@gmail.com">bharat.agl@gmail.com</a>
+      <a href="contact.html">Contact &amp; Map</a>
+    </div>
+  </footer>
+
+  <!-- Course / Service Detail Modal -->
+  <div id="detail-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="m-title">
+    <div class="modal">
+      <button id="m-close" class="modal-close" type="button" aria-label="Close popup">&times;</button>
+      <div class="modal-head">
+        <img id="m-icon" src="icons/ac.svg" alt="">
+        <div>
+          <span id="m-tag" class="modal-tag">Training Course</span>
+          <h3 id="m-title" style="margin:0;">Course details</h3>
+        </div>
+      </div>
+      <ul id="m-list"></ul>
+      <div class="form-actions">
+        <a id="m-wa" class="btn wa" href="https://wa.me/919810925832" target="_blank" rel="noopener">Ask on WhatsApp</a>
+        <a id="m-form" class="btn alt" href="contact.html">Enquiry form</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Floating WhatsApp Button -->
+  <a class="fab" href="https://wa.me/919810925832?text=Hello%2C%20I%20want%20to%20enquire%20about%20A%20to%20Z%20Appliance%20Institute." target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+    <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.5 14.1c-.2.6-1.4 1.2-1.9 1.3-.5.1-1.1.1-1.8-.1-.4-.1-1-.3-1.7-.6-3-1.3-4.9-4.3-5.1-4.5-.2-.2-1.2-1.6-1.2-3 0-1.4.8-2.1 1-2.4.3-.3.6-.3.8-.3h.6c.2 0 .4 0 .7.5.2.6.8 2 .9 2.1.1.2.1.3 0 .5-.1.2-.2.3-.3.5-.2.2-.3.4-.5.5-.2.2-.3.4-.1.7.2.3.8 1.4 1.8 2.2 1.2 1.1 2.2 1.4 2.6 1.6.3.1.5.1.7-.1.2-.2.8-.9 1-1.2.2-.3.4-.3.7-.2.3.1 1.8.8 2.1 1 .3.2.5.2.6.4.1.2.1.8-.2 1.4z"/></svg>
+    <span>WhatsApp</span>
+  </a>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script src="script.js"></script>
+</body>
+</html>
