@@ -6,75 +6,76 @@
   <meta name="description" content="Contact A to Z Home Appliances Technical Training Institute in Najafgarh, Delhi for appliance repair training, PCB courses or repair bookings.">
   <link rel="icon" type="image/svg+xml" href="icons/tot.svg">
   <title>Contact | A to Z Home Appliances Technical Training Institute</title>
-  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@700;800&family=Nunito+Sans:wght@400;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@700;800&family=Noto+Sans+Devanagari:wght@400;700&family=Nunito+Sans:wght@400;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
-  <script>try{if(localStorage.theme==="dark")document.documentElement.className="dark"}catch(e){}</script>
+  <script>try{if(localStorage.theme==="dark")document.documentElement.className="dark";if(localStorage.lang==="hi")document.documentElement.lang="hi"}catch(e){}</script>
 </head>
 <body>
   <header>
-    <a class="logo" href="index.html"><b>A–Z</b> Appliance Institute</a>
+    <a class="logo" href="index.html"><b>A–Z</b> <span data-i18n="brand">Appliance Institute</span></a>
     <nav>
-      <a href="index.html#training">Training</a>
-      <a href="index.html#repair">Repair</a>
-      <a href="index.html#faq">FAQ</a>
-      <a class="active" href="contact.html">Contact</a>
+      <a href="index.html#training" data-i18n="nav_training">Training</a>
+      <a href="index.html#repair" data-i18n="nav_repair">Repair</a>
+      <a href="index.html#faq" data-i18n="nav_faq">FAQ</a>
+      <a class="active" href="contact.html" data-i18n="nav_contact">Contact</a>
+      <button id="lang" type="button" aria-label="Switch language to Hindi">हिंदी</button>
       <button id="theme" type="button">Dark mode</button>
     </nav>
   </header>
 
   <main>
     <section>
-      <span class="pill"><i></i> Quick response on WhatsApp &amp; Phone</span>
-      <h1>Contact us</h1>
-      <p class="hero-lead">Visit the institute in Najafgarh or send a quick enquiry about training, ToT batches or appliance repair.</p>
+      <span class="pill"><i></i> <span data-i18n="c_pill">Quick response on WhatsApp &amp; Phone</span></span>
+      <h1 data-i18n="c_h1">Contact us</h1>
+      <p class="hero-lead" data-i18n="c_lead">Visit the institute in Najafgarh or send a quick enquiry about training, ToT batches or appliance repair.</p>
 
       <div class="two" style="margin-top:24px;">
         <div class="card-box">
-          <h2 style="font-size:1.5rem;margin-top:0;">Send an enquiry</h2>
+          <h2 style="font-size:1.5rem;margin-top:0;" data-i18n="c_form_h">Send an enquiry</h2>
           <form id="f">
-            <label>Your name
-              <input name="n" placeholder="Enter your name" required>
+            <label><span data-i18n="f_name">Your name</span>
+              <input name="n" placeholder="Enter your name" data-i18n-ph="f_name_ph" required>
             </label>
-            <label>Your phone number
+            <label><span data-i18n="f_phone">Your phone number</span>
               <input name="p" type="tel" placeholder="+91 98XXXXXXXX" required>
             </label>
-            <label>I need
+            <label><span data-i18n="f_need">I need</span>
               <select name="s">
-                <option>Training</option>
-                <option>PCB designing &amp; troubleshooting</option>
-                <option>Training of Trainers (ToT)</option>
-                <option>AC repair</option>
-                <option>Refrigerator repair</option>
-                <option>Washing machine repair</option>
-                <option>Microwave repair</option>
-                <option>Other repair</option>
+                <option value="Training" data-i18n="opt_training">Training</option>
+                <option value="PCB designing & troubleshooting" data-i18n="opt_pcb">PCB designing &amp; troubleshooting</option>
+                <option value="Training of Trainers (ToT)" data-i18n="opt_tot">Training of Trainers (ToT)</option>
+                <option value="AC repair" data-i18n="opt_ac">AC repair</option>
+                <option value="Refrigerator repair" data-i18n="opt_fridge">Refrigerator repair</option>
+                <option value="Washing machine repair" data-i18n="opt_wm">Washing machine repair</option>
+                <option value="Microwave repair" data-i18n="opt_mw">Microwave repair</option>
+                <option value="Other repair" data-i18n="opt_other">Other repair</option>
               </select>
             </label>
-            <label>Message
-              <textarea name="m" rows="4" placeholder="Tell us about your course interest or appliance issue..."></textarea>
+            <label><span data-i18n="f_msg">Message</span>
+              <textarea name="m" rows="4" placeholder="Tell us about your course interest or appliance issue..." data-i18n-ph="f_msg_ph"></textarea>
             </label>
             <div class="form-actions">
-              <button id="wa-send" class="btn wa" type="button">Send on WhatsApp</button>
-              <button class="btn alt" type="submit">Send via email</button>
+              <button id="wa-send" class="btn wa" type="button" data-i18n="f_wa_btn">Send on WhatsApp</button>
+              <button class="btn alt" type="submit" data-i18n="f_email_btn">Send via email</button>
             </div>
           </form>
         </div>
 
         <div class="card-box">
           <div class="info-row">
-            <h3>Contact person</h3>
-            <p>Bharat Bhushan Agrawal, Master Trainer</p>
+            <h3 data-i18n="c_person_h">Contact person</h3>
+            <p data-i18n="c_person_p">Bharat Bhushan Agrawal, Master Trainer</p>
           </div>
           <div class="info-row">
-            <h3>Address</h3>
-            <p>RZ-80, Sai Baba Enclave, Near Tehsil, Najafgarh, Delhi 110043</p>
+            <h3 data-i18n="c_addr_h">Address</h3>
+            <p data-i18n="address_text">RZ-80, Sai Baba Enclave, Near Tehsil, Najafgarh, Delhi 110043</p>
             <div class="form-actions">
-              <a class="btn alt sm" href="https://www.google.com/maps/search/?api=1&amp;query=A%20TO%20Z%20HOME%20APPLIANCES%20TECHNICAL%20TRAINING%20INSTITUTE%2C%2080%20Tehsil%20Rd%2C%20Najafgarh%2C%20Delhi%20110043" target="_blank" rel="noopener">Get directions</a>
-              <button class="btn ghost sm" type="button" data-copy="address">Copy address</button>
+              <a class="btn alt sm" href="https://www.google.com/maps/search/?api=1&amp;query=A%20TO%20Z%20HOME%20APPLIANCES%20TECHNICAL%20TRAINING%20INSTITUTE%2C%2080%20Tehsil%20Rd%2C%20Najafgarh%2C%20Delhi%20110043" target="_blank" rel="noopener" data-i18n="c_dir">Get directions</a>
+              <button class="btn ghost sm" type="button" data-copy="address" data-i18n="c_copy_addr">Copy address</button>
             </div>
           </div>
           <div class="info-row">
-            <h3>Email</h3>
+            <h3 data-i18n="c_email_h">Email</h3>
             <p><a href="mailto:bharat.agl@gmail.com">bharat.agl@gmail.com</a></p>
           </div>
           <div id="phone" class="info-row">
@@ -88,12 +89,12 @@
   </main>
 
   <footer>
-    <p><strong>A to Z Home Appliances Technical Training Institute</strong></p>
-    <p>RZ-80, Sai Baba Enclave, Near Tehsil, Najafgarh, Delhi 110043</p>
+    <p><strong data-i18n="foot_name">A to Z Home Appliances Technical Training Institute</strong></p>
+    <p data-i18n="address_text">RZ-80, Sai Baba Enclave, Near Tehsil, Najafgarh, Delhi 110043</p>
     <div class="foot-links">
       <a href="tel:+919810925832">+91 98109 25832</a>
       <a href="mailto:bharat.agl@gmail.com">bharat.agl@gmail.com</a>
-      <a href="index.html">Home</a>
+      <a href="index.html" data-i18n="foot_home">Home</a>
     </div>
   </footer>
 
